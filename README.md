@@ -13,3 +13,8 @@ Question 2:
 shipment question:
 I have been given all 4 directions. I will take input and if direction is 'N', 'E', 'S', 'W' i have multiply them with there rates and weights.
 and if there is tax like haz, priority, i have added them as well in total and Print them. 
+
+
+Question 4:
+
+I have been given time like 4 hour and 20 minutes. to find out the hour angle there is given like (hour %12) * 30 + minute * 0.5 and to find minute angle just multiply the minute with 6. by using these formulas i finally find out the final angle. If angle is above 180 subtract with 360 and got the answer. and print out the final answer of angle. 
