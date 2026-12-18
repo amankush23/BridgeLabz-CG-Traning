@@ -1,6 +1,6 @@
 Day- 1
 
-**Question 1:**
+Question 1:
 
 I was asked to solve problem in which i have been given a salary and their taxes with different slabs. I have to find the final salary i can take back to home. 
 
@@ -10,10 +10,22 @@ Sample Output
 Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 104000.00 Net Take-Home  : Rs 1296000.00
 
 Question 2: 
+
 shipment question:
 I have been given all 4 directions. I will take input and if direction is 'N', 'E', 'S', 'W' i have multiply them with there rates and weights.
 and if there is tax like haz, priority, i have added them as well in total and Print them. 
 
+Question 3 :
+
+Here I have been given problem that there is a date along with its month and year mentioned as per the real calender. Here i have to find out the Next-Day Date. for example :
+
+Sample Input
+Current Date: 28-02-2024
+Sample Output
+Next Date: 29-02-2024
+
+We have to see leap year, new year, last date of month etc. 
+To solve this problem i have find out all of the cases and write with proper conditions. and print the next date.
 
 Question 4:
 
