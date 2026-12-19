@@ -30,3 +30,16 @@ To solve this problem i have find out all of the cases and write with proper con
 Question 4:
 
 I have been given time like 4 hour and 20 minutes. to find out the hour angle there is given like (hour %12) * 30 + minute * 0.5 and to find minute angle just multiply the minute with 6. by using these formulas i finally find out the final angle. If angle is above 180 subtract with 360 and got the answer. and print out the final answer of angle. 
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Day 2 :
+
+Problem 1 : I have been given a problem in which credit score, income, debt % is given and based of the conditions like if CS < 600 reject the applicaton, I have to write a java code and fulfill all of the given conditions and print the status of application of user.
+
+ Sample Input
+ Credit Score: 780 | Annual Income: Rs 900000 | Debt Ratio: 32%
+ Sample Output
+ Loan Decision: Approved (Prime 9.0%)
+
