@@ -36,10 +36,18 @@ I have been given time like 4 hour and 20 minutes. to find out the hour angle th
 
 Day 2 :
 
-Problem 1 : I have been given a problem in which credit score, income, debt % is given and based of the conditions like if CS < 600 reject the applicaton, I have to write a java code and fulfill all of the given conditions and print the status of application of user.
+Problem 1 :
+I have been given a problem in which credit score, income, debt % is given and based of the conditions like if CS < 600 reject the applicaton, I have to write a java code and fulfill all of the given conditions and print the status of application of user.
 
  Sample Input
  Credit Score: 780 | Annual Income: Rs 900000 | Debt Ratio: 32%
  Sample Output
  Loan Decision: Approved (Prime 9.0%)
+
+
+Problem 2 : Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
+Sample Input
+Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
+Sample Output
+Nightly Rate : Rs 5850.00 3-Night Total: Rs 17550.00
 
