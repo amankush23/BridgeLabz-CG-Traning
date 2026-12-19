@@ -45,7 +45,7 @@ I have been given a problem in which credit score, income, debt % is given and b
  Loan Decision: Approved (Prime 9.0%)
 
 
-Problem 2 : Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
+Problem 3 : Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
 Sample Input
 Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
 Sample Output
