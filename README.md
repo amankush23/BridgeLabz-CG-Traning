@@ -53,10 +53,19 @@ Sample Output
 Discriminant: 1.00 | Nature: Two Real Roots Root 1: 3.00 | Root 2: 2.00
 
 
-Problem 3 : Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
+Problem 3 : 
+Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
 
 Sample Input
 Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
 Sample Output
 Nightly Rate : Rs 5850.00 3-Night Total: Rs 17550.00
 
+
+Problem 4: 
+Here is a problem to check Warehouse Four-Corner Overlap Rectangle. Here we have given 2 zones. zone1 has x1, y1, x2 ,y2 and zone 2 has x3, y3, x4, y4. We need to find out the overlapping ractangle. to find out the width we use formula width = min(x2, x4) - max(x1, x3)  and to find out the height we use height = min(y2, y4) - max(y1, y3). If width > 0 and height > 0, there is overlapping and to find their overlap Area: width*height. And print out otherwise we print no overlapping. 
+
+Sample Input
+Zone 1: (0,0) to (5,5) | Zone 2: (3,3) to (8,8)
+Sample Output
+Zones Overlap: Yes | Overlap Area: 4 sq.m
