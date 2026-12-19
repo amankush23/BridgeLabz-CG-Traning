@@ -1,71 +1,262 @@
-Day- 1
+# Java Daily Problem Solving
 
-Question 1:
+A collection of Java programming problems, logical challenges, and coding exercises solved through daily practice. This repository focuses on improving problem-solving skills, understanding core Java concepts, and implementing real-world scenarios using programming.
 
-I was asked to solve problem in which i have been given a salary and their taxes with different slabs. I have to find the final salary i can take back to home. 
+---
 
-Sample Input
+## 📅 Day 1
+
+### Question 1: Salary Tax Calculator
+
+**Problem:** Calculate the total tax payable and net take-home salary based on annual taxable income and different tax slabs.
+
+**Approach:**
+- Take annual taxable income as input.
+- Calculate tax according to the applicable tax slabs.
+- Calculate 4% cess on the base tax.
+- Calculate total tax and subtract it from annual income to get the net take-home salary.
+
+**Sample Input:**
+```text
 Annual Taxable Income: Rs 1400000.00
-Sample Output
-Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 104000.00 Net Take-Home  : Rs 1296000.00
+```
 
-Question 2: 
+**Sample Output:**
+```text
+Base Tax       : Rs 100000.00
+Cess (4%)      : Rs 4000.00
+Total Tax      : Rs 104000.00
+Net Take-Home  : Rs 1296000.00
+```
 
-shipment question:
-I have been given all 4 directions. I will take input and if direction is 'N', 'E', 'S', 'W' i have multiply them with there rates and weights.
-and if there is tax like haz, priority, i have added them as well in total and Print them. 
+---
 
-Question 3 :
+### Question 2: Shipment Cost Calculator
 
-Here I have been given problem that there is a date along with its month and year mentioned as per the real calender. Here i have to find out the Next-Day Date. for example :
+**Problem:** Calculate shipment charges based on transportation direction, shipment weight, and additional charges.
 
-Sample Input
+**Approach:**
+- Take shipment direction (`N`, `E`, `S`, `W`) and weight as input.
+- Apply the corresponding rate based on the direction.
+- Calculate additional charges such as hazardous material (HAZ) and priority shipping.
+- Calculate and display the final shipment cost.
+
+---
+
+### Question 3: Next-Day Date Calculator
+
+**Problem:** Given a date in `DD-MM-YYYY` format, calculate the next calendar date.
+
+**Approach:**
+- Take day, month, and year as input.
+- Check leap-year conditions.
+- Handle different month lengths (28, 29, 30, and 31 days).
+- Update the month when the last day of a month is reached.
+- Update the year when the date is 31st December.
+- Display the next date.
+
+**Sample Input:**
+```text
 Current Date: 28-02-2024
-Sample Output
+```
+
+**Sample Output:**
+```text
 Next Date: 29-02-2024
+```
 
-We have to see leap year, new year, last date of month etc. 
-To solve this problem i have find out all of the cases and write with proper conditions. and print the next date.
+---
 
-Question 4:
+### Question 4: Clock Angle Calculator
 
-I have been given time like 4 hour and 20 minutes. to find out the hour angle there is given like (hour %12) * 30 + minute * 0.5 and to find minute angle just multiply the minute with 6. by using these formulas i finally find out the final angle. If angle is above 180 subtract with 360 and got the answer. and print out the final answer of angle. 
+**Problem:** Calculate the smaller angle between the hour and minute hands of an analog clock for a given time.
 
--------------------------------------------------------------------------------------------------------------------------------------------------
--------------------------------------------------------------------------------------------------------------------------------------------------
+**Approach:**
 
-Day 2 :
+Hour hand angle:
+```java
+((hour % 12) * 30) + (minute * 0.5)
+```
 
-Problem 1 :
-I have been given a problem in which credit score, income, debt % is given and based of the conditions like if CS < 600 reject the applicaton, I have to write a java code and fulfill all of the given conditions and print the status of application of user.
+Minute hand angle:
+```java
+minute * 6
+```
 
- Sample Input
- Credit Score: 780 | Annual Income: Rs 900000 | Debt Ratio: 32%
- Sample Output
- Loan Decision: Approved (Prime 9.0%)
+Final angle:
+```java
+Math.abs(hourAngle - minuteAngle)
+```
 
- Problem 2:
-In this problem I have to find out the roots of the Quadratic Equation. First of all I need to find out the discriminant using formula b^2-4ac. If this discriminant > 0, we will find real roots. If this discriminant == 0, we will find repeated roots. else no real roots. I have used Shri Dharacharya formula and solved it and find real roots. And print it.
+If the calculated angle is greater than 180°, subtract it from 360° to get the smaller angle.
 
-Sample Input
-Coefficients: a = 1, b = -5, c = 6
-Sample Output
-Discriminant: 1.00 | Nature: Two Real Roots Root 1: 3.00 | Root 2: 2.00
+---
 
+## 📅 Day 2
 
-Problem 3 : 
-Problem says I have to book hotel room and to find out the total charges. I have been given room types, charges for peak_season, weekend, and breakfast. I have write code in java to solve problem with if-else conditions. I have print out total charges.
+### Question 1: Loan Eligibility Checker
 
-Sample Input
-Room: 'D' | Nights: 3 | Peak Season: Yes | Weekend: Yes | Breakfast: Yes
-Sample Output
-Nightly Rate : Rs 5850.00 3-Night Total: Rs 17550.00
+**Problem:** Determine a user's loan application status based on credit score, annual income, and debt ratio.
 
+**Approach:**
+- Take credit score, annual income, and debt ratio as input.
+- Check the given eligibility conditions.
+- Reject the application if the credit score is below 600.
+- Evaluate the remaining conditions to determine eligibility and applicable interest rate.
+- Display the final loan decision.
 
-Problem 4: 
-Here is a problem to check Warehouse Four-Corner Overlap Rectangle. Here we have given 2 zones. zone1 has x1, y1, x2 ,y2 and zone 2 has x3, y3, x4, y4. We need to find out the overlapping ractangle. to find out the width we use formula width = min(x2, x4) - max(x1, x3)  and to find out the height we use height = min(y2, y4) - max(y1, y3). If width > 0 and height > 0, there is overlapping and to find their overlap Area: width*height. And print out otherwise we print no overlapping. 
+**Sample Input:**
+```text
+Credit Score: 780
+Annual Income: Rs 900000
+Debt Ratio: 32%
+```
 
-Sample Input
-Zone 1: (0,0) to (5,5) | Zone 2: (3,3) to (8,8)
-Sample Output
-Zones Overlap: Yes | Overlap Area: 4 sq.m
+**Sample Output:**
+```text
+Loan Decision: Approved (Prime 9.0%)
+```
+
+---
+
+### Question 2: Quadratic Equation Solver
+
+**Problem:** Calculate the roots of a quadratic equation and determine their nature.
+
+Standard equation:
+```text
+ax² + bx + c = 0
+```
+
+**Approach:**
+
+Calculate the discriminant:
+```text
+D = b² - 4ac
+```
+
+Determine the nature of roots:
+- `D > 0`: Two distinct real roots.
+- `D == 0`: Two equal real roots.
+- `D < 0`: Complex roots (no real roots).
+
+Use the Sridharacharya formula:
+```text
+Root 1 = (-b + √D) / 2a
+Root 2 = (-b - √D) / 2a
+```
+
+**Sample Input:**
+```text
+a = 1
+b = -5
+c = 6
+```
+
+**Sample Output:**
+```text
+Discriminant: 1.00
+Nature: Two Real Roots
+Root 1: 3.00
+Root 2: 2.00
+```
+
+---
+
+### Question 3: Hotel Room Booking & Cost Calculator
+
+**Problem:** Calculate hotel booking charges based on room type, number of nights, peak season, weekend booking, and breakfast availability.
+
+**Approach:**
+- Take room type and number of nights as input.
+- Determine the base room rate.
+- Apply additional charges for peak season, weekends, and breakfast.
+- Calculate the final nightly rate.
+- Multiply the nightly rate by the number of nights.
+- Display the total booking cost.
+
+**Sample Input:**
+```text
+Room: 'D'
+Nights: 3
+Peak Season: Yes
+Weekend: Yes
+Breakfast: Yes
+```
+
+**Sample Output:**
+```text
+Nightly Rate : Rs 5850.00
+3-Night Total: Rs 17550.00
+```
+
+---
+
+### Question 4: Warehouse Rectangle Overlap Calculator
+
+**Problem:** Given two rectangular warehouse zones, determine whether they overlap and calculate the overlapping area.
+
+**Approach:**
+
+Zone 1: `(x1, y1)` to `(x2, y2)`
+
+Zone 2: `(x3, y3)` to `(x4, y4)`
+
+Calculate overlapping width:
+```java
+width = Math.min(x2, x4) - Math.max(x1, x3);
+```
+
+Calculate overlapping height:
+```java
+height = Math.min(y2, y4) - Math.max(y1, y3);
+```
+
+Check the conditions:
+- If `width > 0` and `height > 0`, the rectangles overlap.
+- Calculate area using `width * height`.
+- Otherwise, there is no overlapping area.
+
+**Sample Input:**
+```text
+Zone 1: (0,0) to (5,5)
+Zone 2: (3,3) to (8,8)
+```
+
+**Sample Output:**
+```text
+Zones Overlap: Yes
+Overlap Area: 4 sq.m.
+```
+
+---
+
+## 📚 Concepts Covered
+
+| Day | Problem-Solving Topics |
+|:---:|---|
+| Day 1 | Tax Calculation, Shipment Cost, Date Handling, Leap Year, Clock Angles |
+| Day 2 | Loan Eligibility, Quadratic Equations, Hotel Billing, Rectangle Overlap |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Java
+- **IDE:** To be updated
+- **Core Concepts:** Variables, Data Types, Operators, Conditional Statements, Mathematical Operations, User Input/Output.
+
+---
+
+## 📈 Progress Tracker
+
+| Day | Problems Solved | Status |
+|:---:|:---:|:---:|
+| Day 1 | 4 | Completed |
+| Day 2 | 4 | Completed |
+| Day 3 | - | Upcoming |
+| Day 4 | - | Upcoming |
+
+---
+
+*This repository will be continuously updated with new daily challenges, problem-solving approaches, and Java implementations as the learning journey progresses.*
