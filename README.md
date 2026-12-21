@@ -231,14 +231,117 @@ Overlap Area: 4 sq.m.
 
 ---
 
+## 📅 Day 3
+
+### Question 1: Smart Thermostat Seasonal Energy Mode Selector
+
+**Problem:** Determine the appropriate air-conditioning mode based on the season (Summer or Winter) and current room temperature.
+
+**Approach:**
+- Take season (`S` for Summer or `W` for Winter) and room temperature as input.
+- For Summer:
+  - Above 28°C: High Cool.
+  - Between 23°C and 28°C: Eco Cool.
+  - Below 23°C: Fan Only.
+- For Winter:
+  - Below 16°C: High Heat.
+  - Between 16°C and 22°C: Eco Heat.
+  - Above 22°C: Fan Only.
+- Use nested conditional statements to determine and display the active mode.
+
+**Sample Input:**
+```text
+Season: S
+Room Temperature: 26
+```
+
+**Sample Output:**
+```text
+Season: Summer
+Mode: Eco Cool
+```
+
+---
+
+### Question 2: Combined Access Rights Checker
+
+**Problem:** Decode numeric permission flags to determine whether a user has View, Edit, and Delete access using bitwise operations.
+
+**Approach:**
+- Take a numeric permission code as input.
+- Assign individual permission flags:
+  - View = 1
+  - Edit = 2
+  - Delete = 4
+- Use the bitwise AND (`&`) operator to check each permission independently.
+- Display `Yes` if the corresponding permission is enabled; otherwise, display `No`.
+
+**Bitwise Checks:**
+```java
+(code & view) == 1
+(code & edit) == 2
+(code & Delete) == 4
+```
+
+**Sample Input:**
+```text
+Permission Code: 5
+```
+
+**Sample Output:**
+```text
+Code 5 -> View: Yes | Edit: No | Delete: Yes
+```
+
+---
+
+### Question 3: University Ending Score & Honors Standing Converter
+
+**Problem:** Calculate the average percentage and 10-point score from three subject marks and determine the student's academic standing based on specified eligibility conditions.
+
+**Approach:**
+- Take marks of three subjects as input.
+- Calculate the average percentage:
+```java
+average = (s1 + s2 + s3) / 3.0;
+```
+- Convert the percentage into a 10-point score:
+```java
+score = average / 10.0;
+```
+- Apply academic standing conditions:
+  - Score >= 8.5 and every subject mark >= 50: First Division with Distinction.
+  - Any subject mark below 40: Fail.
+  - Score >= 6.0: First Division.
+  - Score >= 4.0: Pass.
+  - Otherwise: Fail.
+- Display the percentage, 10-point score, and final academic standing.
+
+**Sample Input:**
+```text
+Subject 1: 92
+Subject 2: 88
+Subject 3: 90
+```
+
+**Sample Output:**
+```text
+Percentage: 90.00%
+Score: 9.00/10
+Standing: First Division with Distinction
+```
+
+---
+
+
+
 ## 📚 Concepts Covered
 
 | Day | Problem-Solving Topics |
 |:---:|---|
 | Day 1 | Tax Calculation, Shipment Cost, Date Handling, Leap Year, Clock Angles |
 | Day 2 | Loan Eligibility, Quadratic Equations, Hotel Billing, Rectangle Overlap |
-
----
+| Day 3 | Nested Conditional Statements, Bitwise Operators, Permission Checking, Percentage Calculation, Academic Grading |
 
 ## 🛠️ Tech Stack
 
@@ -254,7 +357,7 @@ Overlap Area: 4 sq.m.
 |:---:|:---:|:---:|
 | Day 1 | 4 | Completed |
 | Day 2 | 4 | Completed |
-| Day 3 | - | Upcoming |
+| Day 3 | 3 | Completed |
 | Day 4 | - | Upcoming |
 
 ---
