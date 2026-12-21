@@ -357,7 +357,7 @@ Standing: First Division with Distinction
 |:---:|:---:|:---:|
 | Day 1 | 4 | Completed |
 | Day 2 | 4 | Completed |
-| Day 3 | 3 | Completed |
+| Day 3 | 4 | Completed |
 | Day 4 | - | Upcoming |
 
 ---
