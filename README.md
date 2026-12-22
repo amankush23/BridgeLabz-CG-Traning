@@ -1,6 +1,6 @@
 # Java Daily Problem Solving
 
-A collection of Java programming problems, logical challenges, and coding exercises solved through daily practice. This repository focuses on improving problem-solving skills, understanding core Java concepts, and implementing real-world scenarios using programming.
+A collection of Java programming problems and daily coding exercises focused on improving logical thinking, problem-solving skills, and core Java concepts through real-world scenarios.
 
 ---
 
@@ -8,13 +8,11 @@ A collection of Java programming problems, logical challenges, and coding exerci
 
 ### Question 1: Salary Tax Calculator
 
-**Problem:** Calculate the total tax payable and net take-home salary based on annual taxable income and different tax slabs.
+**Problem:** Calculate income tax using different tax slabs and determine the net take-home salary.
 
 **Approach:**
-- Take annual taxable income as input.
-- Calculate tax according to the applicable tax slabs.
-- Calculate 4% cess on the base tax.
-- Calculate total tax and subtract it from annual income to get the net take-home salary.
+- Take annual taxable income and calculate tax according to applicable tax slabs.
+- Add 4% cess to the base tax and subtract total tax from income.
 
 **Sample Input:**
 ```text
@@ -33,27 +31,32 @@ Net Take-Home  : Rs 1296000.00
 
 ### Question 2: Shipment Cost Calculator
 
-**Problem:** Calculate shipment charges based on transportation direction, shipment weight, and additional charges.
+**Problem:** Calculate shipment charges based on transportation direction, weight, and additional services.
 
 **Approach:**
-- Take shipment direction (`N`, `E`, `S`, `W`) and weight as input.
-- Apply the corresponding rate based on the direction.
-- Calculate additional charges such as hazardous material (HAZ) and priority shipping.
-- Calculate and display the final shipment cost.
+- Take shipment direction and weight as input and calculate charges using the corresponding rates.
+- Add hazardous material and priority shipping charges to determine the final cost.
+
+**Sample Input:**
+```text
+Direction: N
+Weight: 10
+```
+
+**Sample Output:**
+```text
+To be updated
+```
 
 ---
 
 ### Question 3: Next-Day Date Calculator
 
-**Problem:** Given a date in `DD-MM-YYYY` format, calculate the next calendar date.
+**Problem:** Calculate the next calendar date from a given date in DD-MM-YYYY format.
 
 **Approach:**
-- Take day, month, and year as input.
-- Check leap-year conditions.
-- Handle different month lengths (28, 29, 30, and 31 days).
-- Update the month when the last day of a month is reached.
-- Update the year when the date is 31st December.
-- Display the next date.
+- Check leap-year conditions and determine the number of days in the current month.
+- Increment the date and update the month or year when necessary.
 
 **Sample Input:**
 ```text
@@ -69,26 +72,22 @@ Next Date: 29-02-2024
 
 ### Question 4: Clock Angle Calculator
 
-**Problem:** Calculate the smaller angle between the hour and minute hands of an analog clock for a given time.
+**Problem:** Calculate the smaller angle between the hour and minute hands of an analog clock.
 
 **Approach:**
+- Calculate the hour-hand and minute-hand angles using the given time.
+- Find their absolute difference and convert angles greater than 180° into the smaller angle.
 
-Hour hand angle:
-```java
-((hour % 12) * 30) + (minute * 0.5)
+**Sample Input:**
+```text
+Hour: 3
+Minute: 30
 ```
 
-Minute hand angle:
-```java
-minute * 6
+**Sample Output:**
+```text
+Angle: 75.00°
 ```
-
-Final angle:
-```java
-Math.abs(hourAngle - minuteAngle)
-```
-
-If the calculated angle is greater than 180°, subtract it from 360° to get the smaller angle.
 
 ---
 
@@ -96,14 +95,11 @@ If the calculated angle is greater than 180°, subtract it from 360° to get the
 
 ### Question 1: Loan Eligibility Checker
 
-**Problem:** Determine a user's loan application status based on credit score, annual income, and debt ratio.
+**Problem:** Determine loan approval and applicable interest rates using credit score, annual income, and debt ratio.
 
 **Approach:**
-- Take credit score, annual income, and debt ratio as input.
-- Check the given eligibility conditions.
-- Reject the application if the credit score is below 600.
-- Evaluate the remaining conditions to determine eligibility and applicable interest rate.
-- Display the final loan decision.
+- Take credit score, annual income, and debt ratio as input and check eligibility conditions.
+- Determine loan approval status and applicable interest rate based on the conditions.
 
 **Sample Input:**
 ```text
@@ -123,28 +119,9 @@ Loan Decision: Approved (Prime 9.0%)
 
 **Problem:** Calculate the roots of a quadratic equation and determine their nature.
 
-Standard equation:
-```text
-ax² + bx + c = 0
-```
-
 **Approach:**
-
-Calculate the discriminant:
-```text
-D = b² - 4ac
-```
-
-Determine the nature of roots:
-- `D > 0`: Two distinct real roots.
-- `D == 0`: Two equal real roots.
-- `D < 0`: Complex roots (no real roots).
-
-Use the Sridharacharya formula:
-```text
-Root 1 = (-b + √D) / 2a
-Root 2 = (-b - √D) / 2a
-```
+- Calculate the discriminant using D = b² - 4ac to determine the nature of the roots.
+- Apply the quadratic formula to calculate real roots or identify complex roots.
 
 **Sample Input:**
 ```text
@@ -165,19 +142,15 @@ Root 2: 2.00
 
 ### Question 3: Hotel Room Booking & Cost Calculator
 
-**Problem:** Calculate hotel booking charges based on room type, number of nights, peak season, weekend booking, and breakfast availability.
+**Problem:** Calculate hotel booking costs based on room type, number of nights, peak season, weekends, and breakfast.
 
 **Approach:**
-- Take room type and number of nights as input.
-- Determine the base room rate.
-- Apply additional charges for peak season, weekends, and breakfast.
-- Calculate the final nightly rate.
-- Multiply the nightly rate by the number of nights.
-- Display the total booking cost.
+- Determine the base room rate and apply additional charges based on booking conditions.
+- Calculate the final nightly rate and multiply it by the number of nights.
 
 **Sample Input:**
 ```text
-Room: 'D'
+Room: D
 Nights: 3
 Peak Season: Yes
 Weekend: Yes
@@ -194,28 +167,11 @@ Nightly Rate : Rs 5850.00
 
 ### Question 4: Warehouse Rectangle Overlap Calculator
 
-**Problem:** Given two rectangular warehouse zones, determine whether they overlap and calculate the overlapping area.
+**Problem:** Determine whether two rectangular warehouse zones overlap and calculate their overlapping area.
 
 **Approach:**
-
-Zone 1: `(x1, y1)` to `(x2, y2)`
-
-Zone 2: `(x3, y3)` to `(x4, y4)`
-
-Calculate overlapping width:
-```java
-width = Math.min(x2, x4) - Math.max(x1, x3);
-```
-
-Calculate overlapping height:
-```java
-height = Math.min(y2, y4) - Math.max(y1, y3);
-```
-
-Check the conditions:
-- If `width > 0` and `height > 0`, the rectangles overlap.
-- Calculate area using `width * height`.
-- Otherwise, there is no overlapping area.
+- Calculate overlapping width and height using Math.min() and Math.max().
+- If both dimensions are positive, multiply them to calculate the overlapping area.
 
 **Sample Input:**
 ```text
@@ -235,19 +191,11 @@ Overlap Area: 4 sq.m.
 
 ### Question 1: Smart Thermostat Seasonal Energy Mode Selector
 
-**Problem:** Determine the appropriate air-conditioning mode based on the season (Summer or Winter) and current room temperature.
+**Problem:** Select the appropriate cooling or heating mode based on season and room temperature.
 
 **Approach:**
-- Take season (`S` for Summer or `W` for Winter) and room temperature as input.
-- For Summer:
-  - Above 28°C: High Cool.
-  - Between 23°C and 28°C: Eco Cool.
-  - Below 23°C: Fan Only.
-- For Winter:
-  - Below 16°C: High Heat.
-  - Between 16°C and 22°C: Eco Heat.
-  - Above 22°C: Fan Only.
-- Use nested conditional statements to determine and display the active mode.
+- Take season (S/W) and room temperature as input and check the corresponding temperature ranges.
+- Use nested conditional statements to determine the active thermostat mode.
 
 **Sample Input:**
 ```text
@@ -265,23 +213,11 @@ Mode: Eco Cool
 
 ### Question 2: Combined Access Rights Checker
 
-**Problem:** Decode numeric permission flags to determine whether a user has View, Edit, and Delete access using bitwise operations.
+**Problem:** Check View, Edit, and Delete permissions using numeric permission flags and bitwise operations.
 
 **Approach:**
-- Take a numeric permission code as input.
-- Assign individual permission flags:
-  - View = 1
-  - Edit = 2
-  - Delete = 4
-- Use the bitwise AND (`&`) operator to check each permission independently.
-- Display `Yes` if the corresponding permission is enabled; otherwise, display `No`.
-
-**Bitwise Checks:**
-```java
-(code & view) == 1
-(code & edit) == 2
-(code & Delete) == 4
-```
+- Assign permission flags: View = 1, Edit = 2, and Delete = 4.
+- Use the bitwise AND (&) operator to independently check each permission.
 
 **Sample Input:**
 ```text
@@ -297,31 +233,15 @@ Code 5 -> View: Yes | Edit: No | Delete: Yes
 
 ### Question 3: University Ending Score & Honors Standing Converter
 
-**Problem:** Calculate the average percentage and 10-point score from three subject marks and determine the student's academic standing based on specified eligibility conditions.
+**Problem:** Calculate percentage, convert it into a 10-point score, and determine academic standing based on subject marks.
 
 **Approach:**
-- Take marks of three subjects as input.
-- Calculate the average percentage:
-```java
-average = (s1 + s2 + s3) / 3.0;
-```
-- Convert the percentage into a 10-point score:
-```java
-score = average / 10.0;
-```
-- Apply academic standing conditions:
-  - Score >= 8.5 and every subject mark >= 50: First Division with Distinction.
-  - Any subject mark below 40: Fail.
-  - Score >= 6.0: First Division.
-  - Score >= 4.0: Pass.
-  - Otherwise: Fail.
-- Display the percentage, 10-point score, and final academic standing.
+- Calculate the average of three subject marks and divide it by 10 to get the score.
+- Apply subject-wise eligibility and grading conditions to determine the final academic standing.
 
 **Sample Input:**
 ```text
-Subject 1: 92
-Subject 2: 88
-Subject 3: 90
+Marks: 92, 88, 90
 ```
 
 **Sample Output:**
@@ -333,7 +253,35 @@ Standing: First Division with Distinction
 
 ---
 
+### Question 4: Exact Change Coin & Note Minimum Breakdown
 
+**Problem:** Calculate the minimum number of Indian currency notes and coins required to return exact change.
+
+**Approach:**
+- Calculate the change by subtracting the ticket fare from the amount paid.
+- Use greedy division and remainder operations to distribute notes and coins from highest to lowest denomination.
+
+**Sample Input:**
+```text
+Paid: Rs 2000
+Ticket Fare: Rs 637
+```
+
+**Sample Output:**
+```text
+Change Owed: Rs 1363
+500 x 2
+200 x 1
+100 x 1
+50 x 1
+20 x 0
+10 x 1
+5 x 0
+2 x 1
+1 x 1
+```
+
+---
 
 ## 📚 Concepts Covered
 
@@ -341,13 +289,15 @@ Standing: First Division with Distinction
 |:---:|---|
 | Day 1 | Tax Calculation, Shipment Cost, Date Handling, Leap Year, Clock Angles |
 | Day 2 | Loan Eligibility, Quadratic Equations, Hotel Billing, Rectangle Overlap |
-| Day 3 | Nested Conditional Statements, Bitwise Operators, Permission Checking, Percentage Calculation, Academic Grading |
+| Day 3 | Conditional Statements, Bitwise Operators, Permission Checking, Academic Grading, Greedy Approach |
+
+---
 
 ## 🛠️ Tech Stack
 
 - **Language:** Java
 - **IDE:** To be updated
-- **Core Concepts:** Variables, Data Types, Operators, Conditional Statements, Mathematical Operations, User Input/Output.
+- **Concepts:** Variables, Data Types, Operators, Conditional Statements, Bitwise Operations, Mathematical Calculations, User Input/Output.
 
 ---
 
@@ -362,4 +312,4 @@ Standing: First Division with Distinction
 
 ---
 
-*This repository will be continuously updated with new daily challenges, problem-solving approaches, and Java implementations as the learning journey progresses.*
+*Daily practice, consistent learning, and continuous improvement with Java.*
