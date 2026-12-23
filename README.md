@@ -324,7 +324,24 @@ Tier: Tier-1 Urgent
 ```text
 Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
 ```
+### 2. Grid 90-Degree Clockwise Floor Plan Rotator
 
+**Problem:** Rotate a 3×3 floor-plan matrix exactly 90 degrees clockwise so that its orientation changes.
+
+**Approach:**
+- Take a 3×3 matrix as input and create another matrix to store rotated elements.
+- Use `rotated[j][2-i] = arr[i][j]` to rotate the matrix clockwise and print the result.
+
+**Sample Input:**
+```text
+1 2 3
+4 5 6
+7 8 9
+
+Rotated 90 Clockwise:
+7 4 1
+8 5 2
+9 6 3
 ---
 
 ## 📚 Concepts Covered
@@ -345,7 +362,7 @@ Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
 | Day 2 | 4 | Completed |
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
-| Day 5 | 1 | In Progress |
+| Day 5 | 2 | Completed |
 
 ## 🛠️ Tech Stack
 
