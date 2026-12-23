@@ -401,7 +401,6 @@ Saddle Point: 15
 Row: 3, Col: 1
 ```
 
----
 ### 5. Daily Profit Best Unbroken Streak Total
 
 **Problem:** Find the maximum sum of profit/loss across any contiguous sequence of consecutive days.
@@ -419,6 +418,66 @@ Row: 3, Col: 1
 **Sample Output:**
 ```text
 Best Unbroken Streak Total: 6
+```
+
+### 6. Grid Row-Zero Cleaner (Without Chain Reaction)
+
+**Problem:** Zero out every row and column containing an original zero in a 3×3 grid without causing cascading changes.
+
+**Approach:**
+- Use separate boolean arrays to record which rows and columns contain original zeros.
+- Traverse the matrix again and set elements to zero wherever the corresponding row or column is marked.
+
+**Sample Input:**
+```text
+1 1 1
+1 0 1
+1 1 1
+```
+
+**Sample Output:**
+```text
+1 0 1
+0 0 0
+1 0 1
+```
+
+### 7. Stock Price Single Buy-Then-Sell Best Profit
+
+**Problem:** Find the maximum profit from buying a stock on one day and selling it on a later day.
+
+**Approach:**
+- Track the minimum stock price seen so far while traversing daily prices.
+- Calculate potential profit for each day and update the maximum profit.
+
+**Sample Input:**
+```text
+6
+70 15 50 30 65 40
+```
+
+**Sample Output:**
+```text
+Best Trade Profit: Rs 50 (Buy @ Rs 15, Sell @ Rs 65)
+```
+
+### 8. Number Line Longest Consecutive Run Spotter
+
+**Problem:** Find the length of the longest consecutive whole-number sequence in an unsorted list.
+
+**Approach:**
+- Use a HashSet to store unique numbers and ignore duplicates.
+- Identify sequence starting points and count consecutive numbers to find the longest run.
+
+**Sample Input:**
+```text
+6
+100 4 200 1 3 2
+```
+
+**Sample Output:**
+```text
+Longest Consecutive Run Length: 4
 ```
 
 ## 📚 Concepts Covered
