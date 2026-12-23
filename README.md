@@ -281,6 +281,81 @@ Change Owed: Rs 1363
 1 x 1
 ```
 
+## 📅 Day 4
+
+### Question 1: Exact Change Coin & Note Minimum Breakdown
+
+**Problem:** Calculate the minimum number of Indian currency notes and coins required to return exact change.
+
+**Approach:**
+- Calculate the change by subtracting the ticket fare from the amount paid.
+- Use greedy division and remainder operations to distribute notes and coins from highest to lowest denomination.
+
+**Sample Input:**
+```text
+Paid: Rs 2000
+Ticket Fare: Rs 637
+```
+
+**Sample Output:**
+```text
+Change Owed: Rs 1363
+500 x 2
+200 x 1
+100 x 1
+50 x 1
+20 x 0
+10 x 1
+5 x 0
+2 x 1
+1 x 1
+```
+
+---
+
+### Question 2: Train Arrival 24-Hour Time Addition With Day Wrap
+
+**Problem:** Calculate the exact train arrival time by adding travel duration to the departure time and determine the number of days crossed.
+
+**Approach:**
+- Convert the departure time into total minutes and add the travel duration.
+- Calculate day rollover using division by 1440 and convert the remaining minutes back into hours and minutes.
+
+**Sample Input:**
+```text
+Departure: 22:45
+Travel Duration: 195 minutes
+```
+
+**Sample Output:**
+```text
+Arrival Time: 02:00 (+1 day)
+```
+
+---
+
+### Question 3: Parcel Delivery Priority Lane Score Assigner
+
+**Problem:** Calculate a parcel's priority score based on its delivery conditions and assign an urgency tier.
+
+**Approach:**
+- Add priority points for fragile, perishable, express, and long-distance delivery conditions.
+- Assign Tier-1 Urgent, Tier-2 Fast, or Tier-3 Standard based on the final score.
+
+**Sample Input:**
+```text
+Fragile: Yes
+Perishable: No
+Express: Yes
+Distance: 250 km
+```
+
+**Sample Output:**
+```text
+Priority Score: 90
+Tier: Tier-1 Urgent
+```
+
 ---
 
 ## 📚 Concepts Covered
@@ -289,15 +364,8 @@ Change Owed: Rs 1363
 |:---:|---|
 | Day 1 | Tax Calculation, Shipment Cost, Date Handling, Leap Year, Clock Angles |
 | Day 2 | Loan Eligibility, Quadratic Equations, Hotel Billing, Rectangle Overlap |
-| Day 3 | Conditional Statements, Bitwise Operators, Permission Checking, Academic Grading, Greedy Approach |
-
----
-
-## 🛠️ Tech Stack
-
-- **Language:** Java
-- **IDE:** To be updated
-- **Concepts:** Variables, Data Types, Operators, Conditional Statements, Bitwise Operations, Mathematical Calculations, User Input/Output.
+| Day 3 | Conditional Statements, Bitwise Operators, Permission Checking, Academic Grading |
+| Day 4 | Greedy Approach, Currency Denominations, Time Conversion, Arithmetic Operations, Conditional Scoring |
 
 ---
 
@@ -308,8 +376,17 @@ Change Owed: Rs 1363
 | Day 1 | 4 | Completed |
 | Day 2 | 4 | Completed |
 | Day 3 | 4 | Completed |
-| Day 4 | - | Upcoming |
+| Day 4 | 3 | Completed |
+| Day 5 | - | Upcoming |
 
 ---
+
+## 🛠️ Tech Stack
+
+- **Language:** Java
+- **IDE:** To be updated
+- **Concepts:** Variables, Data Types, Operators, Conditional Statements, Bitwise Operations, Mathematical Calculations, User Input/Output.
+
+
 
 *Daily practice, consistent learning, and continuous improvement with Java.*
