@@ -402,6 +402,24 @@ Row: 3, Col: 1
 ```
 
 ---
+### 5. Daily Profit Best Unbroken Streak Total
+
+**Problem:** Find the maximum sum of profit/loss across any contiguous sequence of consecutive days.
+
+**Approach:**
+- Use Kadane's Algorithm to decide whether to extend the current streak or start a new one.
+- Track the maximum sum found so far and print the best unbroken streak total.
+
+**Sample Input:**
+```text
+8
+-2 1 -3 4 -1 2 1 -5
+```
+
+**Sample Output:**
+```text
+Best Unbroken Streak Total: 6
+```
 
 ## 📚 Concepts Covered
 
@@ -421,7 +439,7 @@ Row: 3, Col: 1
 | Day 2 | 4 | Completed |
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
-| Day 5 | 3 | In Progress |
+| Day 5 | 4 | Completed |
 
 ## 🛠️ Tech Stack
 
