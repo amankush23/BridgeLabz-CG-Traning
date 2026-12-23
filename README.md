@@ -7,6 +7,7 @@ A collection of daily Java programming problems focused on improving logical thi
 ## 📅 Day 1
 
 ### 1. Salary Tax Calculator
+
 **Problem:** Calculate income tax and net take-home salary using tax slabs.
 
 **Approach:**
@@ -17,6 +18,7 @@ A collection of daily Java programming problems focused on improving logical thi
 ```text
 Annual Taxable Income: Rs 1400000.00
 ```
+
 **Sample Output:**
 ```text
 Base Tax       : Rs 100000.00
@@ -26,6 +28,7 @@ Net Take-Home  : Rs 1296000.00
 ```
 
 ### 2. Shipment Cost Calculator
+
 **Problem:** Calculate shipment charges based on direction, weight, and additional services.
 
 **Approach:**
@@ -37,9 +40,11 @@ Net Take-Home  : Rs 1296000.00
 Direction: N
 Weight: 10
 ```
+
 **Sample Output:** To be updated.
 
 ### 3. Next-Day Date Calculator
+
 **Problem:** Calculate the next date from a given date.
 
 **Approach:**
@@ -50,12 +55,14 @@ Weight: 10
 ```text
 Current Date: 28-02-2024
 ```
+
 **Sample Output:**
 ```text
 Next Date: 29-02-2024
 ```
 
 ### 4. Clock Angle Calculator
+
 **Problem:** Find the smaller angle between clock hands.
 
 **Approach:**
@@ -67,6 +74,7 @@ Next Date: 29-02-2024
 Hour: 3
 Minute: 30
 ```
+
 **Sample Output:**
 ```text
 Angle: 75.00°
@@ -77,6 +85,7 @@ Angle: 75.00°
 ## 📅 Day 2
 
 ### 1. Loan Eligibility Checker
+
 **Problem:** Determine loan approval and interest rate using financial conditions.
 
 **Approach:**
@@ -89,12 +98,14 @@ Credit Score: 780
 Annual Income: Rs 900000
 Debt Ratio: 32%
 ```
+
 **Sample Output:**
 ```text
 Loan Decision: Approved (Prime 9.0%)
 ```
 
 ### 2. Quadratic Equation Solver
+
 **Problem:** Calculate quadratic equation roots and their nature.
 
 **Approach:**
@@ -107,6 +118,7 @@ a = 1
 b = -5
 c = 6
 ```
+
 **Sample Output:**
 ```text
 Discriminant: 1.00
@@ -116,6 +128,7 @@ Root 2: 2.00
 ```
 
 ### 3. Hotel Room Booking & Cost Calculator
+
 **Problem:** Calculate hotel charges based on room type and booking conditions.
 
 **Approach:**
@@ -130,6 +143,7 @@ Peak Season: Yes
 Weekend: Yes
 Breakfast: Yes
 ```
+
 **Sample Output:**
 ```text
 Nightly Rate : Rs 5850.00
@@ -137,6 +151,7 @@ Nightly Rate : Rs 5850.00
 ```
 
 ### 4. Warehouse Rectangle Overlap Calculator
+
 **Problem:** Check rectangle overlap and calculate the overlapping area.
 
 **Approach:**
@@ -148,6 +163,7 @@ Nightly Rate : Rs 5850.00
 Zone 1: (0,0) to (5,5)
 Zone 2: (3,3) to (8,8)
 ```
+
 **Sample Output:**
 ```text
 Zones Overlap: Yes
@@ -159,6 +175,7 @@ Overlap Area: 4 sq.m.
 ## 📅 Day 3
 
 ### 1. Smart Thermostat Seasonal Energy Mode Selector
+
 **Problem:** Select heating or cooling mode based on season and temperature.
 
 **Approach:**
@@ -170,6 +187,7 @@ Overlap Area: 4 sq.m.
 Season: S
 Room Temperature: 26
 ```
+
 **Sample Output:**
 ```text
 Season: Summer
@@ -177,6 +195,7 @@ Mode: Eco Cool
 ```
 
 ### 2. Combined Access Rights Checker
+
 **Problem:** Check View, Edit, and Delete permissions using bitwise operators.
 
 **Approach:**
@@ -187,12 +206,14 @@ Mode: Eco Cool
 ```text
 Permission Code: 5
 ```
+
 **Sample Output:**
 ```text
 Code 5 -> View: Yes | Edit: No | Delete: Yes
 ```
 
 ### 3. University Ending Score & Honors Standing Converter
+
 **Problem:** Calculate academic percentage, score, and final standing.
 
 **Approach:**
@@ -203,6 +224,7 @@ Code 5 -> View: Yes | Edit: No | Delete: Yes
 ```text
 Marks: 92, 88, 90
 ```
+
 **Sample Output:**
 ```text
 Percentage: 90.00%
@@ -211,6 +233,7 @@ Standing: First Division with Distinction
 ```
 
 ### 4. Exact Change Coin & Note Minimum Breakdown
+
 **Problem:** Calculate the minimum currency notes and coins required for exact change.
 
 **Approach:**
@@ -222,6 +245,7 @@ Standing: First Division with Distinction
 Paid: Rs 2000
 Ticket Fare: Rs 637
 ```
+
 **Sample Output:**
 ```text
 Change Owed: Rs 1363
@@ -241,6 +265,7 @@ Change Owed: Rs 1363
 ## 📅 Day 4
 
 ### 1. Exact Change Coin & Note Minimum Breakdown
+
 **Problem:** Calculate the minimum currency notes and coins required for exact change.
 
 **Approach:**
@@ -252,6 +277,7 @@ Change Owed: Rs 1363
 Paid: Rs 2000
 Ticket Fare: Rs 637
 ```
+
 **Sample Output:**
 ```text
 Change Owed: Rs 1363
@@ -267,6 +293,7 @@ Change Owed: Rs 1363
 ```
 
 ### 2. Train Arrival 24-Hour Time Addition With Day Wrap
+
 **Problem:** Calculate arrival time after adding travel duration to departure time.
 
 **Approach:**
@@ -278,12 +305,14 @@ Change Owed: Rs 1363
 Departure: 22:45
 Travel Duration: 195 minutes
 ```
+
 **Sample Output:**
 ```text
 Arrival Time: 02:00 (+1 day)
 ```
 
 ### 3. Parcel Delivery Priority Lane Score Assigner
+
 **Problem:** Calculate parcel priority scores and assign urgency tiers.
 
 **Approach:**
@@ -297,6 +326,7 @@ Perishable: No
 Express: Yes
 Distance: 250 km
 ```
+
 **Sample Output:**
 ```text
 Priority Score: 90
@@ -308,6 +338,7 @@ Tier: Tier-1 Urgent
 ## 📅 Day 5
 
 ### 1. Spiral Clockwise 3x3 Warehouse Shelf Walk
+
 **Problem:** Traverse a 3×3 matrix in clockwise inward spiral order.
 
 **Approach:**
@@ -320,10 +351,12 @@ Tier: Tier-1 Urgent
 4 5 6
 7 8 9
 ```
+
 **Sample Output:**
 ```text
 Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
 ```
+
 ### 2. Grid 90-Degree Clockwise Floor Plan Rotator
 
 **Problem:** Rotate a 3×3 floor-plan matrix exactly 90 degrees clockwise so that its orientation changes.
@@ -337,11 +370,37 @@ Spiral Order: [1, 2, 3, 6, 9, 8, 7, 4, 5]
 1 2 3
 4 5 6
 7 8 9
+```
 
+**Sample Output:**
+```text
 Rotated 90 Clockwise:
 7 4 1
 8 5 2
 9 6 3
+```
+
+### 3. Terrain Map Saddle-Point Lookout Spotter
+
+**Problem:** Find a saddle point in a 3×3 elevation grid. A saddle point is the minimum element in its row and simultaneously the maximum element in its column.
+
+**Approach:**
+- Find the minimum element of each row and maximum element of each column.
+- Compare matrix elements with both arrays to identify the saddle point and print its 1-based position.
+
+**Sample Input:**
+```text
+3 7 8
+9 11 13
+15 16 17
+```
+
+**Sample Output:**
+```text
+Saddle Point: 15
+Row: 3, Col: 1
+```
+
 ---
 
 ## 📚 Concepts Covered
@@ -352,7 +411,7 @@ Rotated 90 Clockwise:
 | Day 2 | Loan Eligibility, Equations, Billing, Rectangles |
 | Day 3 | Conditionals, Bitwise Operators, Grading, Greedy |
 | Day 4 | Currency, Time Conversion, Priority Scoring |
-| Day 5 | 2D Arrays, Matrix Traversal, Nested Loops |
+| Day 5 | 2D Arrays, Matrix Traversal, Spiral Traversal, Matrix Rotation, Saddle Point |
 
 ## 📈 Progress Tracker
 
@@ -362,13 +421,13 @@ Rotated 90 Clockwise:
 | Day 2 | 4 | Completed |
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
-| Day 5 | 2 | Completed |
+| Day 5 | 3 | In Progress |
 
 ## 🛠️ Tech Stack
 
 - **Language:** Java
 - **IDE:** To be updated
-- **Concepts:** Core Java, OOP, Loops, Arrays, Operators, Conditional Statements, Problem Solving.
+- **Concepts:** Core Java, OOP, Loops, Arrays, Operators, Conditional Statements, 2D Arrays, Matrix Operations, Problem Solving.
 
 ---
 
