@@ -498,7 +498,7 @@ Longest Consecutive Run Length: 4
 | Day 2 | 4 | Completed |
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
-| Day 5 | 4 | Completed |
+| Day 5 | 7 | Completed |
 
 ## 🛠️ Tech Stack
 
