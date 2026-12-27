@@ -504,6 +504,32 @@ Longest Consecutive Run Length: 4
 [1, 2, 1]
 [1, 3, 3, 1]
 [1, 4, 6, 4, 1]
+
+### 3. Bank Deposit Batch Multi-Rule Filter With Early Abort
+
+**Problem:** Process bank deposits by skipping canceled slips (0) and immediately stopping the audit when an emergency freeze code (99999) is encountered. Calculate the total valid deposits processed before the freeze.
+
+**Approach:**
+- Use an array to store deposit amounts.
+- Use an enhanced for loop to process each deposit.
+- Use `continue` to skip canceled slips (0).
+- Use `break` to stop processing when 99999 appears.
+- Add valid deposits to the total and print the audited amount.
+
+**Sample Input:**
+```text
+Deposits (Rs): [500, 0, 700, 99999, 300]
+```
+
+**Sample Output:**
+```text
+Counted Slip: Rs 500
+Skipped canceled slip
+Counted Slip: Rs 700
+Emergency freeze triggered!
+Audited Valid Total: Rs 1200
+```
+
 ```
 
 ### 2. Number Factorization Prime Building Blocks Printer
@@ -546,7 +572,7 @@ Prime Factors of 360: [2, 2, 2, 3, 3, 5]
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
 | Day 5 | 7 | Completed |
-| Day 6 | 2 | Completed |
+| Day 6 | 3 | Completed |
 
 ## 🛠️ Tech Stack
 
