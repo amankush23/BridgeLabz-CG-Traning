@@ -480,6 +480,52 @@ Best Trade Profit: Rs 50 (Buy @ Rs 15, Sell @ Rs 65)
 Longest Consecutive Run Length: 4
 ```
 
+## 📅 Day 6
+
+### 1. Pascal's Triangle Generator
+
+**Problem:** Generate Pascal's Triangle for the given number of rows. Each row starts and ends with 1, while every middle element is the sum of the two elements directly above it.
+
+**Approach:**
+- Use a 2D ArrayList to store all rows.
+- Initialize every element of a new row with 1.
+- Calculate middle elements using the sum of the two elements from the previous row.
+- Print each row on a new line.
+
+**Sample Input:**
+```text
+5
+```
+
+**Sample Output:**
+```text
+[1]
+[1, 1]
+[1, 2, 1]
+[1, 3, 3, 1]
+[1, 4, 6, 4, 1]
+```
+
+### 2. Number Factorization Prime Building Blocks Printer
+
+**Problem:** Break a positive integer into its prime factors in ascending order, including repeated factors.
+
+**Approach:**
+- Start checking divisors from 2.
+- Use a while loop to repeatedly divide the number by the same divisor while it is divisible.
+- Check divisors up to the square root of the remaining number.
+- If the remaining number is greater than 1, add it as the final prime factor.
+
+**Sample Input:**
+```text
+360
+```
+
+**Sample Output:**
+```text
+Prime Factors of 360: [2, 2, 2, 3, 3, 5]
+```
+
 ## 📚 Concepts Covered
 
 | Day | Topics |
@@ -489,6 +535,7 @@ Longest Consecutive Run Length: 4
 | Day 3 | Conditionals, Bitwise Operators, Grading, Greedy |
 | Day 4 | Currency, Time Conversion, Priority Scoring |
 | Day 5 | 2D Arrays, Matrix Traversal, Spiral Traversal, Matrix Rotation, Saddle Point |
+| Day 6 | Pascal's Triangle, Nested Loops, ArrayList, 2D Lists, Prime Factorization, Loops |
 
 ## 📈 Progress Tracker
 
@@ -499,6 +546,7 @@ Longest Consecutive Run Length: 4
 | Day 3 | 4 | Completed |
 | Day 4 | 3 | Completed |
 | Day 5 | 7 | Completed |
+| Day 6 | 2 | Completed |
 
 ## 🛠️ Tech Stack
 
